@@ -1,0 +1,75 @@
+name: Bug report
+description: Report a reading, scrolling, audio or control problem.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing Lore Reader. Please check for an existing report first.
+        Issues are public. Remove personal information from logs and recordings.
+  - type: input
+    id: version
+    attributes:
+      label: Lore Reader version
+      description: The version shown in the title bar and the release ZIP you downloaded.
+      placeholder: "0.4 / Windows x64 beta"
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game or application
+      placeholder: "Game title and version if known"
+    validations:
+      required: true
+  - type: dropdown
+    id: display
+    attributes:
+      label: Game display mode
+      options:
+        - Borderless Windowed
+        - Windowed
+        - Exclusive fullscreen
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: input
+    attributes:
+      label: Reader controls used
+      options:
+        - Keyboard / mouse
+        - Xbox controller
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Describe Start, scrolling, pause, entry switching and any further button presses.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Include a repeated or missing phrase and approximate recording timestamp if available.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: PC and capture details
+      description: Windows version, display resolution/scaling, capture mode, CPU/GPU if useful. Do not paste a full personal system report.
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Optional recording or screenshots
+      description: Attach a short example and note where the issue occurs.
