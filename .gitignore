@@ -1,0 +1,11 @@
+# This repository is for distribution documentation only.
+# Keep build files, release assets and development sources outside it.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/LICENSE.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.yml
+!/.github/ISSUE_TEMPLATE/config.yml
